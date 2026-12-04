@@ -33,7 +33,7 @@ The plugin currently targets LichtFeld Studio 0.5.4 or newer. The integration ha
    This creates a junction from `%USERPROFILE%\.lichtfeld\plugins\splat_repair` to the plugin folder. To install a copy instead, add `-Copy`.
 3. Start LichtFeld Studio and enable the plugin in its Plugins panel if needed. The **Splat Repair** tab appears in the main panel.
 
-LichtFeld installs the base Python dependencies from `splat_repair/pyproject.toml` when it sets up the plugin environment. See the [User Guide](docs/USER_GUIDE.md) for the repair workflow, Deep Fill setup, and troubleshooting.
+When installed through the Marketplace, LichtFeld reads the root `pyproject.toml` to set up the plugin environment. The Windows checkout installer links directly to the implementation package, which keeps its development manifest at `splat_repair/pyproject.toml`. See the [User Guide](docs/USER_GUIDE.md) for the repair workflow, Deep Fill setup, and troubleshooting.
 
 ## Documentation
 

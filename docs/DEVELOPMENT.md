@@ -6,6 +6,8 @@ This repository contains the LichtFeld integration and a vendored copy of the Sp
 
 ```text
 install.ps1                     Windows junction or copy installer
+__init__.py                     Marketplace entry point forwarding lifecycle calls
+pyproject.toml                  Marketplace manifest and base Python dependencies
 splat_repair/
   __init__.py                   Plugin lifecycle and capability registration
   ui.py                          Main panel, Fast Fill, Deep Fill, Dependencies, History
@@ -13,7 +15,7 @@ splat_repair/
   bridge.py                      LichtFeld scene snapshots and undo-aware edits
   jobs.py                        Worker jobs and UI-thread handoff
   deps.py                        Dependency status and optional Deep Fill setup
-  pyproject.toml                 Plugin metadata and base Python dependencies
+  pyproject.toml                 Development environment and engine dependency lock
   engine/
     __init__.py                  LichtFeld-free adapter for Fast Fill and Deep Fill
     convert.py                   Array, selection, camera, and coordinate conversions
@@ -51,7 +53,7 @@ The scripts use a fake `lichtfeld` module for scene, selection, and undo behavio
 splat_repair\.venv\Scripts\python.exe splat_repair\tests\deep_smoke.py
 ```
 
-Install a working checkout into LichtFeld with `install.ps1`. The default junction makes code edits visible to the plugin after reload. Use `install.ps1 -Copy` to install a standalone copy.
+Install a working checkout into LichtFeld with `install.ps1`. The default junction makes code edits visible to the plugin after reload. Use `install.ps1 -Copy` to install a standalone copy. The Marketplace installs the public repository root, so the root manifest and forwarding entry point are kept alongside the nested implementation package.
 
 ## Contribution workflow
 

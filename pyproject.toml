@@ -1,0 +1,19 @@
+[project]
+name = "splat_repair"
+version = "0.1.1"
+description = "Fast Fill and Deep Fill for Gaussian splat scenes in LichtFeld Studio"
+authors = [{ name = "JTLea" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pillow>=9.5",
+    "zstandard>=0.21",
+]
+
+[tool.lichtfeld]
+hot_reload = true
+plugin_api = ">=1,<2"
+lichtfeld_version = ">=0.5.4"
+required_features = []

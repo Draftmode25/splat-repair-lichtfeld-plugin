@@ -15,7 +15,7 @@ The engine in `splat_repair/engine/splatcore/` is vendored from Splat Repair com
 
 ### Install from the LichtFeld Studio Plugin Marketplace
 
-After this GitHub repository is public, open the Plugin Marketplace in LichtFeld Studio, paste this repository URL into the **GitHub URL or shorthand** field, and select **Install**:
+Open the Plugin Marketplace in LichtFeld Studio, paste this public repository URL into the **GitHub URL or shorthand** field, and select **Install**:
 
 `https://github.com/JoshuaTrapani/splat-repair-lichtfeld-plugin`
 

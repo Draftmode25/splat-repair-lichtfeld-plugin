@@ -13,6 +13,14 @@ The engine in `splat_repair/engine/splatcore/` is vendored from Splat Repair com
 
 ## Install
 
+### Install from the LichtFeld Studio Plugin Marketplace
+
+After this GitHub repository is public, open the Plugin Marketplace in LichtFeld Studio, paste this repository URL into the **GitHub URL or shorthand** field, and select **Install**:
+
+`https://github.com/JoshuaTrapani/splat-repair-lichtfeld-plugin`
+
+This installs the plugin directly from GitHub into the LichtFeld installation. It does not mean the plugin has been reviewed, endorsed, or added to the browsable registry catalog. LichtFeld Studio displays its own warning that community plugins are used at the user's risk.
+
 The plugin currently targets LichtFeld Studio 0.5.4 or newer. The integration has been developed against 0.5.4 and 0.5.5 APIs. The supplied installer is for Windows.
 
 1. Clone or download this repository.
@@ -35,7 +43,13 @@ LichtFeld installs the base Python dependencies from `splat_repair/pyproject.tom
 
 ## Current release status
 
-This repository is being prepared for the author's testing. It has not been published as an official LichtFeld registry plugin. Do not treat the current version as a tested stable release. Before publishing, follow the verification checklist in the Development Guide and confirm the current submission process with LichtFeld maintainers if an in-app registry listing is desired.
+This is an independently maintained community plugin. It is not an official LichtFeld Studio plugin, has not been reviewed or endorsed by the LichtFeld maintainers, and is not a browsable registry catalog listing. The repository owner has not independently reviewed every part of the code and does not claim that this is a production-ready or fully audited release. Review the Development Guide checklist before relying on it in important work, and keep backups of your scenes.
+
+## Development disclosure and use at your own risk
+
+This plugin was developed with substantial assistance from OpenAI ChatGPT Codex and Anthropic Claude Code. The repository owner is not a professional software developer and has not independently reviewed every part of the implementation. AI assistance does not replace testing, security review, or legal review.
+
+The plugin is provided "as is" to the extent permitted by applicable law, without warranties. Use it at your own risk and keep backups of your work. This notice explains the project's status, but it does not guarantee exemption from liability where applicable law does not allow one.
 
 ## License
 

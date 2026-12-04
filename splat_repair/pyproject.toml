@@ -1,0 +1,23 @@
+[project]
+name = "splat_repair"
+version = "0.1.1"
+description = "Splat Repair inside LichtFeld Studio: Fast Fill and Deep Fill on the live Gaussian scene"
+authors = [{ name = "JTLea" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+# The engine's base requirements, as in splat-repair core/requirements.txt.
+# Deep Fill (torch+CUDA, gsplat, LaMa) is installed separately from the panel
+# into ~/.lichtfeld/splat_repair_deep -- see deps.py and README.md for why.
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pillow>=9.5",
+    "zstandard>=0.21",
+]
+
+[tool.lichtfeld]
+hot_reload = true
+plugin_api = ">=1,<2"
+# Developed against LichtFeld Studio v0.5.4 (installed) / v0.5.5 (source).
+lichtfeld_version = ">=0.5.4"
+required_features = []

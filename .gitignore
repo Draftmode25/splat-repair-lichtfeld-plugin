@@ -1,0 +1,15 @@
+# Python runtime and generated files
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Large optional model and CUDA dependency downloads
+**/site-packages/
+big-lama.pt

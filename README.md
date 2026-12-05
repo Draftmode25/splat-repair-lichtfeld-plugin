@@ -17,13 +17,13 @@ The engine in `splat_repair/engine/splatcore/` is vendored from Splat Repair com
 
 1. In LichtFeld Studio, select the **Plugins** button on the left toolbar to open the Plugin Marketplace.
 
-   ![Plugins button in the LichtFeld Studio toolbar](docs/assets/open-plugin-marketplace.png)
+   ![Plugins button in the LichtFeld Studio toolbar](docs/assets/open-marketplace-from-toolbar.png)
 
 2. Expand **GitHub URL or shorthand** if needed, paste this public repository URL, and select **Install**:
 
    `https://github.com/Draftmode25/splat-repair-lichtfeld-plugin`
 
-   ![Plugin Marketplace with the repository URL entered and Install highlighted](docs/assets/install-from-github-url.png)
+   ![Plugin Marketplace with the repository URL entered and Install highlighted](docs/assets/enter-github-url-to-install.png)
 
 3. Wait for installation to finish. Then find **Splat Repair** in the Plugins panel and enable it if it is not already enabled.
 
